@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chef Giwa — Contemporary Cloud Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/css/style.css"/>
+</head>
+<body>
+
+<!-- ===== CINEMATIC INTRO ===== -->
+<div id="intro-overlay">
+  <div id="intro-scenes">
+    <div class="scene" id="scene1">
+      <div class="scene-img" style="background-image:url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1400&q=80')"></div>
+      <div class="scene-text">FIRE.</div>
+    </div>
+    <div class="scene" id="scene2">
+      <div class="scene-img" style="background-image:url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=1400&q=80')"></div>
+      <div class="scene-text">FLAVOUR.</div>
+    </div>
+    <div class="scene" id="scene3">
+      <div class="scene-img" style="background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?w=1400&q=80')"></div>
+      <div class="scene-text">CULTURE.</div>
+    </div>
+    <div class="scene" id="scene4">
+      <div class="scene-img" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80')"></div>
+      <div class="scene-text">CHEF GIWA'S KITCHEN.</div>
+    </div>
+  </div>
+  <div id="intro-logo">
+    <div class="intro-logo-ring"></div>
+    <div class="intro-logo-ring r2"></div>
+    <h1>CHEF<br/><span>GIWA</span></h1>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<nav id="navbar">
+  <div class="nav-logo">Chef <span>Giwa</span></div>
+  <ul class="nav-links">
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-order-btn" onclick="scrollToMenu()">Order Now</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMobileNav()">☰</button>
+</nav>
+<div id="mobile-nav">
+  <button class="mobile-close" onclick="toggleMobileNav()">✕</button>
+  <ul>
+    <li><a href="#menu" onclick="toggleMobileNav()">Menu</a></li>
+    <li><a href="#about" onclick="toggleMobileNav()">About</a></li>
+    <li><a href="#faq" onclick="toggleMobileNav()">FAQ</a></li>
+    <li><a href="#contact" onclick="toggleMobileNav()">Contact</a></li>
+    <li><a href="#menu" onclick="toggleMobileNav()" class="mobile-order-link">Order Now</a></li>
+  </ul>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg-video">
+    <div class="hero-bg-img" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Contemporary Cloud Kitchen • Abuja</p>
+    <h1 class="hero-title">
+      <span class="line1">CHEF</span>
+      <span class="line2">GIWA</span>
+    </h1>
+    <p class="hero-sub">5.3M likes. 123K followers. One reason — <em>the food hits different.</em></p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="scrollToMenu()">
+        <span>Order Now</span>
+        <div class="btn-spark"></div>
+      </button>
+      <a href="https://www.tiktok.com/@chefgiwa1" target="_blank" class="btn-ghost">Watch on TikTok ↗</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="5300000">0</span><span class="stat-label">TikTok Likes</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num" data-target="123000">0</span><span class="stat-label">Followers</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num" data-target="1700000">0</span><span class="stat-label">Views on Top Video</span></div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="about-container">
+    <div class="about-img-wrap">
+      <div class="about-img-frame">
+        <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=600&q=80" alt="Chef cooking"/>
+        <div class="about-img-accent"></div>
+      </div>
+      <div class="about-floating-card">
+        <span>🔥</span>
+        <div>
+          <strong>Cloud Kitchen</strong>
+          <p>Abuja's finest<br/>delivered to you</p>
+        </div>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-eyebrow">Our Story</p>
+      <h2>Cooking is our<br/><em>love language.</em></h2>
+      <p>Chef Giwa runs a contemporary cloud kitchen bringing restaurant-quality Nigerian and continental dishes straight to your door. With 5.3M TikTok likes, one bite explains everything.</p>
+      <p>Every dish is made fresh, seasoned right, and delivered hot. No shortcuts. No compromise.</p>
+      <div class="about-badges">
+        <div class="badge">🍲 Fresh Daily</div>
+        <div class="badge">🚗 Fast Delivery</div>
+        <div class="badge">💳 Pay on Delivery</div>
+        <div class="badge">⭐ 5M+ Fans</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section id="menu">
+  <div class="menu-header">
+    <p class="section-eyebrow">What We Cook</p>
+    <h2>The Menu</h2>
+    <p class="menu-sub">Pick as many items as you want. Mix and match across categories.</p>
+  </div>
+
+  <div class="menu-tabs" id="menuTabs">
+    {% for category in menu %}
+    <button class="tab-btn {% if loop.first %}active{% endif %}" onclick="switchTab('{{ category }}', this)">{{ category }}</button>
+    {% endfor %}
+  </div>
+
+  {% for category, items in menu.items() %}
+  <div class="menu-grid {% if loop.first %}active{% endif %}" id="tab-{{ category.replace(' ', '-').replace('&', 'and') }}">
+    {% for item in items %}
+    <div class="menu-card" data-id="{{ item.id }}" data-name="{{ item.name }}" data-price="{{ item.price }}">
+      <div class="menu-card-img">
+        <img src="{{ item.image }}" alt="{{ item.name }}" loading="lazy"/>
+        <div class="menu-card-overlay">
+          <button class="add-btn" onclick="addToCart({{ item.id }}, '{{ item.name }}', {{ item.price }}, this)">
+            <span>+ Add</span>
+          </button>
+        </div>
+      </div>
+      <div class="menu-card-body">
+        <h3>{{ item.name }}</h3>
+        <p>{{ item.desc }}</p>
+        <div class="menu-card-footer">
+          <span class="price">₦{{ "{:,}".format(item.price) }}</span>
+          <button class="quick-add" onclick="addToCart({{ item.id }}, '{{ item.name }}', {{ item.price }}, this)">+</button>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+
+<!-- ===== CART SIDEBAR ===== -->
+<div id="cart-sidebar">
+  <div class="cart-header">
+    <h3>Your Order</h3>
+    <button onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">
+      <span>🍽️</span>
+      <p>Your cart is empty.<br/>Add something delicious!</p>
+    </div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <span id="cartTotal">₦0</span>
+    </div>
+    <button class="checkout-btn" onclick="openCheckout()">Proceed to Checkout →</button>
+  </div>
+</div>
+<div id="cart-backdrop" onclick="toggleCart()"></div>
+
+<!-- Float Cart Button -->
+<button class="float-cart" id="floatCart" onclick="toggleCart()">
+  🛒 <span id="cartCount">0</span>
+</button>
+
+<!-- ===== CHECKOUT MODAL ===== -->
+<div id="checkout-modal">
+  <div class="checkout-box">
+    <button class="checkout-close" onclick="closeCheckout()">✕</button>
+    <h2>Almost there! 🍽️</h2>
+    <p class="checkout-sub">Fill in your details and we'll deliver fresh to your door.</p>
+    <div class="checkout-form">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="custName" placeholder="e.g. Emeka Okafor"/>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="custPhone" placeholder="e.g. 0812 345 6789"/>
+      </div>
+      <div class="form-group">
+        <label>Email (optional — for receipt)</label>
+        <input type="email" id="custEmail" placeholder="you@email.com"/>
+      </div>
+      <div class="form-group">
+        <label>Delivery Address</label>
+        <textarea id="custAddress" rows="3" placeholder="House number, street, area — be specific!"></textarea>
+      </div>
+      <div class="form-group">
+        <label>Special Instructions (optional)</label>
+        <input type="text" id="custNotes" placeholder="e.g. Extra spicy, no onions"/>
+      </div>
+      <div class="order-summary-box">
+        <h4>Order Summary</h4>
+        <div id="checkoutItems"></div>
+        <div class="summary-total">
+          <span>Total (Pay on Delivery)</span>
+          <strong id="checkoutTotal">₦0</strong>
+        </div>
+      </div>
+      <button class="place-order-btn" id="placeOrderBtn" onclick="placeOrder()">
+        <span id="orderBtnText">Place Order — Pay on Delivery 🚗</span>
+        <div class="btn-loader" id="btnLoader" style="display:none"></div>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== DELIVERY VAN ANIMATION ===== -->
+<div id="van-animation">
+  <div class="van-scene">
+    <div class="van-road"></div>
+    <div class="van-city-bg"></div>
+    <div class="van-body" id="vanBody">
+      <div class="van-door left-door" id="leftDoor"></div>
+      <div class="van-door right-door" id="rightDoor"></div>
+      <div class="van-window"></div>
+      <div class="van-logo-side">CHEF GIWA</div>
+      <div class="van-wheel front"></div>
+      <div class="van-wheel rear"></div>
+      <div class="van-exhaust"><div class="exhaust-puff"></div></div>
+    </div>
+    <div class="van-text" id="vanText">
+      <div class="van-order-id" id="vanOrderId"></div>
+      <div class="van-msg">Your order is on the way! 🔥</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="faq-container">
+    <p class="section-eyebrow">Got Questions?</p>
+    <h2>Frequently Asked</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Where do you deliver?</span><span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><p>We currently deliver within Abuja. Depending on your location, delivery may take 30–60 minutes. Enter your address at checkout and we'll confirm.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>How do I pay?</span><span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><p>We currently accept <strong>Pay on Delivery</strong> — have cash or your phone ready when our rider arrives. Online payments coming soon.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Can I order multiple items?</span><span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><p>Absolutely! Mix and match across all categories — rice, soups, proteins, drinks. There's no item limit. Just add everything you want to your cart.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Is the food freshly made?</span><span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><p>100%. Chef Giwa cooks every order fresh. No reheating, no shortcuts. That's why we have 5.3M TikTok likes.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>What is a cloud kitchen?</span><span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><p>A cloud kitchen is a professional kitchen that focuses only on delivery — no restaurant seating, just great food made to order and delivered fast. Better food, lower cost, faster delivery.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>How do I track my order?</span><span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><p>After placing your order, you'll receive a confirmation with your order ID. Our team will call you before arrival. You can also DM us on TikTok @chefgiwa1.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Can I customize my order?</span><span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><p>Yes! Use the "Special Instructions" field at checkout — extra spicy, no onions, double protein — we'll do our best to accommodate.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-container">
+    <div class="contact-info">
+      <p class="section-eyebrow">Get in Touch</p>
+      <h2>Let's Talk Food</h2>
+      <p>Got a catering request, bulk order, or event? Reach out and let's make it happen.</p>
+      <div class="contact-links">
+        <a href="https://www.tiktok.com/@chefgiwa1" target="_blank" class="contact-link tiktok">
+          <span>🎵</span> @chefgiwa1 on TikTok
+        </a>
+        <a href="tel:+2348000000000" class="contact-link phone">
+          <span>📞</span> Call / WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="contact-form-wrap">
+      <div class="contact-card">
+        <h3>Quick Message</h3>
+        <input type="text" id="msgName" placeholder="Your Name"/>
+        <input type="tel" id="msgPhone" placeholder="Phone Number"/>
+        <textarea id="msgText" rows="4" placeholder="What's on your mind?"></textarea>
+        <button onclick="sendMessage()">Send Message 💬</button>
+        <div id="msgStatus"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2>CHEF <span>GIWA</span></h2>
+      <p>Contemporary Cloud Kitchen<br/>Abuja, Nigeria</p>
+    </div>
+    <div class="footer-links">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.tiktok.com/@chefgiwa1" target="_blank">TikTok</a>
+    </div>
+    <p class="footer-copy">© 2025 Chef Giwa. All rights reserved. Made with 🔥 in Abuja.</p>
+  </div>
+</footer>
+
+<script src="/static/js/main.js"></script>
+</body>
+</html>

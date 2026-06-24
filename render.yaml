@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: chefgiwa
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: BREVO_API_KEY
+        sync: false
+      - key: OWNER_EMAIL
+        value: chefgiwa@gmail.com
